@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>My snack recipe card</title>
+    </head>
+    <body bgcolor="sky blue">
+     <h1>My snack recipe card</h1>
+     <img src="https://simplyhomecooked.com/wp-content/uploads/2022/08/buttermilk-pancakes-2.jpg"width="200" heigth="200">
+     <ul>
+        <li>flour</li>
+        <li>Baking powder</li>
+        <li>sugar</li>
+        <li>salt</li>
+        <li>milk</li>
+        <li>egg</li>
+        <li>butter</li>
+     </ul>
+     <ol>
+        <li>Whisk the flour, baking, sugar and salt together in a large bowl.</li>
+        <li>Whisk the milk, egg1. , melted butter, and vanilla extract in a separate bowl or jug.</li>
+        <li>Pour the wet ingredients into the dry ingredients and stir until just combined. Leave some small lumps so the pancakes
+        stay tender.</li>
+        <li>1. Let the batter sit for about 10 minutes while you heat the pan.</li>
+        <li>1. Heat a non-stick frying pan or griddle over medium heat and lightly coat with butter or oil.</li>
+        <li>Scoop about 1/4 cup (60 ml) of batter per pancake onto the pan. Cook for 2 to 3 minutes until bubbles form on top and the
+        edges look set.</li>
+        <li>1. Flip with a spatula and cook for another 1 to 3 minutes until golden brown.</li>
+        <li>Serve warm with maple syrup, butter, lemon and sugar, or fresh fruit. For more local ideas and tips, see Chelsea Sugar.</li>
+     </ol>
+     <body>
+        <img src="https://i.pinimg.com/1200x/5f/05/64/5f05644ae711fa471dbbb893fdd0cfb2.jpg" width="200" height="250">
+        <ul>
+            <li>Blue berries</li>
+            <li>Banana</li>
+            <li>Milk</li>
+            <li>Coconut yogurt</li>
+            <li>Blueberry syrup</li>
+        </ul>
+        <ol>
+            <li>Blend a blueberry-banana mixture and a separate pineapple-banana-yogurt mixture. Alternate spooning or pouring both
+            layers into a glass, dragging a knife or toothpick along the sides to swirl them together.</li>
+            <li>Drizzle blueberry syrup or thick puree around the inside of a clear glass, pour in a blueberry-milk-ice cream smoothie,
+            and top with whipped cream and fresh berries.</li>
+            <li>• Spoon a purple berry base into a bowl, add dollops of a lighter or pink fruit blend (like dragon fruit or pineapple),
+            sprinkle coconut or spirulina for "stars," and spiral outward with a toothpick.</li>
+        </ol>
+       <p>Enjoy your meal</p>
+</html>
